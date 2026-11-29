@@ -21,7 +21,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "a6c47fcad747f9da6258986147373b1d04b154d2a4c15f219ae9f202e3ca9443"
+      "sha256": "7925b53f1941cfa9a059f4bb763e3f2212a10a55e10b7fa9975d3e240d910159"
     },
     {
       "path": "docs/assets/insertion-oblique.gif",
@@ -30,6 +30,10 @@
     {
       "path": "docs/assets/insertion-oblique.png",
       "sha256": "f0799dc49ff5c2133b09984e3aace86340cf1bc96f16a197d3174739ba4cd167"
+    },
+    {
+      "path": "docs/assets/insertion-ppo-oblique.gif",
+      "sha256": "ec165a6dce57913e9d09469414c7eff9fa2c6553983a055dd1368f07fe44bfdf"
     },
     {
       "path": "docs/assets/learned-architecture.svg",
