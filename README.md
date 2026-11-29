@@ -132,9 +132,20 @@ python -m pip install -e .
 
 **This is a source release.** Trained weights, datasets, fitted calibration/normalization files, raw experiment records, reports and videos are not distributed here. The README includes selected presentation images. Full numerical reproduction additionally requires the matching external artifacts; archived launchers intentionally verify those original inputs and their hashes.
 
+### Verify the current checkout
+
+```bash
+python -B tools/verify_repository.py
+```
+
+`code_manifest.json` records the current tracked file paths and SHA256 hashes.
+The verifier checks complete tracked-file coverage and Python syntax without
+loading a model or starting a simulation. Both hosting platforms publish the
+same file tree, even though their earlier commit histories may differ.
+
 ### Inspect the original source snapshot
 
-The original code-only release is commit [`332d310`](https://github.com/aryawuyitong/kinova_wheel_project/commit/332d310365f662cb6268c25708eb2d6c6ede1176). Its exact file manifest predates this README and the presentation assets. To verify that immutable snapshot from a clone:
+The original code-only release is commit [`332d310`](https://github.com/aryawuyitong/kinova_wheel_project/commit/332d310365f662cb6268c25708eb2d6c6ede1176). Its exact file manifest predates the current documentation and source-directory consolidation. To verify that immutable snapshot from a clone:
 
 ```bash
 KINOVA_SOURCE_SNAPSHOT=$(mktemp -d)
@@ -144,7 +155,7 @@ python -B "$KINOVA_SOURCE_SNAPSHOT/tools/verify_code_release.py" \
   --release-dir "$KINOVA_SOURCE_SNAPSHOT"
 ```
 
-The verifier checks file hashes, original file coverage and Python syntax without importing the project or running a simulation. Run it on that original snapshot: later documentation additions are deliberately outside its exact-coverage manifest. See [source-release notes](README_CODE_RELEASE.md) for external-artifact requirements.
+The verifier checks file hashes, original file coverage and Python syntax without importing the project or running a simulation. Run it on that original snapshot: later documentation additions are deliberately outside its exact-coverage manifest. See the [original source-release notes](https://github.com/aryawuyitong/kinova_wheel_project/blob/332d310365f662cb6268c25708eb2d6c6ede1176/README_CODE_RELEASE.md) for external-artifact requirements.
 
 ## Repository map
 
@@ -153,13 +164,18 @@ kinova_wheel/                  Simulation environments, robot integration, CAD a
 scripts/                       PPO training and diagnostic utilities
 tests/                         Project tests; some require external historical fixtures
 runs/diagnostics/               Nominal helper source modules, without rollout data
-research/frozen_final/
-  sources/                     Final controller and frozen evaluation entrypoints
-  frozen_runner/               Policy adapters, filtering, training and measurement code
-  source_*/                    Preserved source dependencies from earlier stages
-tools/                         Original source-release preparation and verification
+research/
+  frozen_final/sources/        Final controller and evaluation entrypoints
+  frozen_final/frozen_runner/  Runtime filters, policy adapters and measurement code
+  cfm_training/               CFM model, training, export and tests
+  development_repair/         Development repair experiments and tests
+  reference_helpers/          Shared collection and diagnostic helpers
+  provenance/                 Distinct historical method specifications
+tools/
+  verify_repository.py        Current source-integrity verification
+  legacy_publication/         Original publication utilities, retained for provenance
 docs/assets/                   README diagrams and selected simulation images
-source_manifest.json           Original code-snapshot hashes and source roles
+code_manifest.json             Current organized source hashes
 ```
 
 ### Start reading here
@@ -172,6 +188,11 @@ source_manifest.json           Original code-snapshot hashes and source roles
 | Learned action-target model and training | [`target_model.py`](research/frozen_final/frozen_runner/target_model.py), [`train_action_target.py`](research/frozen_final/frozen_runner/train_action_target.py) |
 | CFM model | [`cfm_model.py`](research/frozen_final/frozen_runner/cfm_model.py) |
 | Frozen evaluation design | [`README_EN.txt`](research/frozen_final/sources/README_EN.txt) |
+
+The research directories retain every distinct Python/shell implementation from
+the evaluated source archive while removing repeated nested copies. See
+[the research code guide](research/README.md) for the directory roles and the
+external-artifact requirements of historical launchers.
 
 ## Research context
 

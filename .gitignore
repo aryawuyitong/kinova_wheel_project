@@ -1,0 +1,51 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+.ssh/
+credentials/
+
+# External training and evaluation artifacts
+checkpoints/
+datasets/
+data/
+outputs/
+recordings/
+reports/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+*.jsonl
+*.csv
+*.tsv
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.pdf
+*.docx
+*.tex
+*.zip
+*.tar
+*.gz
+*.log
+
+# Keep nominal helper source, but never add rollout artifacts.
+runs/*
+!runs/diagnostics/
+runs/diagnostics/*
+!runs/diagnostics/*.py
