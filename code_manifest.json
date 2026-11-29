@@ -21,7 +21,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "7925b53f1941cfa9a059f4bb763e3f2212a10a55e10b7fa9975d3e240d910159"
+      "sha256": "1c203b0e3e4bfe53977b361f53e7af67296945119f84e58c760af7103c90f2a4"
+    },
+    {
+      "path": "docs/assets/cfm-without-vs-classical.gif",
+      "sha256": "6d48bd7ba8fd8a5a1d38c1e6d33275f498d1664006cccbb09a27fcc88bcc7dff"
     },
     {
       "path": "docs/assets/insertion-oblique.gif",
@@ -42,6 +46,10 @@
     {
       "path": "docs/assets/method-pipeline.svg",
       "sha256": "74818299d5e9b20efccdd95ccd9f2081a4394d3cf9c54074af1ebcc601e8e272"
+    },
+    {
+      "path": "docs/assets/ppo-without-vs-classical.gif",
+      "sha256": "416270c9ae47d77e044855243afc7fd9f3aafb6dec9aaae749b5850620a0ac1f"
     },
     {
       "path": "kinova_wheel/__init__.py",

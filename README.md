@@ -52,6 +52,24 @@ The study compares **unfiltered**, **classical-filtered** and **learned-filtered
 
 *Complete insertion replays from the frozen final evaluation: **PPO + classical filter** (left) and **CFM + classical filter** (right), matched `frozen_fresh_1` start and oblique camera. Each looping GIF retains all **111 recorded control states (0–110)**: **22.2 seconds at 0.25× simulation speed**, representing 5.5 seconds of simulation. Both rollouts insert with retained grasp, zero recorded wheel/hub and wheel/leg net contact force, and no above-tolerance sampled CAD intersection. RViz visualizes recorded simulation states; numerical outcomes come from the saved physics and geometry records. The GIFs loop independently; the per-frame control labels identify corresponding states.*
 
+### Without vs. classical filter
+
+Each comparison pairs **unfiltered execution (left)** with the **classical runtime filter (right)**. The panels use the **same actual initial state** (`frozen_fresh_1`), **oblique camera**, frozen proposer checkpoint and 110-control budget. Each is a **single synchronized GIF** with all **111 control states (0–110)** aligned by control index: **22.2 seconds at 0.25× simulation speed**. This compares the full runtime wrapper, including its additional robot-state inputs and fixed calibration.
+
+#### PPO: unfiltered vs. classical filter
+
+<img src="docs/assets/ppo-without-vs-classical.gif" alt="Synchronized full PPO comparison: without filter on the left and with classical filter on the right, same initial state and oblique camera, complete controls 0 through 110 at 0.25x simulation speed" width="100%" />
+
+**Recorded outcome on this start:** unfiltered PPO does not insert, stalls late, and records a **529.29 N** peak wheel/hub net contact force; PPO with the classical filter **inserts**, has **zero recorded wheel/hub and wheel/leg net contact force**, and does not stall.
+
+#### CFM: unfiltered vs. classical filter
+
+<img src="docs/assets/cfm-without-vs-classical.gif" alt="Synchronized full CFM comparison: without filter on the left and with classical filter on the right, same initial state and oblique camera, complete controls 0 through 110 at 0.25x simulation speed" width="100%" />
+
+**Recorded outcome on this start:** unfiltered CFM does not insert, stalls late, and records an **85.02 N** peak wheel/hub net contact force; CFM with the classical filter **inserts**, has **zero recorded wheel/hub and wheel/leg net contact force**, and does not stall.
+
+*Both filtered runs retain the grasp, have complete known sampled geometry, and have no above-tolerance sampled CAD intersection. These are exact saved-state visualizations of the evaluated rollouts; numerical contact and geometry outcomes come from the recorded physics and CAD checks. The paired GIFs show the full wrapper effect on this one matched start, not a general safety guarantee.*
+
 ## Method
 
 <img src="docs/assets/method-pipeline.svg" alt="Runtime pipeline from proprioceptive observations and a frozen PPO or CFM proposal through candidate generation, shared checking and arbitration, and executed action; simulator truth is used only for evaluation" width="100%" />
