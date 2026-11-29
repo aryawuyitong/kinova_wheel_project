@@ -1,0 +1,24 @@
+{
+  "package": "cfm_policy_start_v1",
+  "status": "prepared_for_user_run",
+  "files_sha256": {
+    "README_EN.txt": "fb1ebea19c509b92244ee9a632ec0bcabac326dcbdd785c481e5a403d8a1e917",
+    "cfm_model.py": "0be4724d814cba2f545c4eb456e697df8a05f5ace304f216e819b88ed2f5e728",
+    "data_export.py": "451df51573155d32a6da13570d41972fd97b85c190a09a81f8855638fcd5cf6f",
+    "download_cfm_start.sh": "ba00c72202f91bb66c8a8e0054220ca5f896f6dce4eb62c3e67ee74f0c5dfb18",
+    "freeze_method.py": "3da5e8cfd97298d50620cc4807f1a87051e920caca6bf413e099f0c7af4c8f02",
+    "preparation_evidence.json": "108ccdead95e740f1349f490b14cd424b0be20bb3ce2cd4829a9f7bc029b9ecf",
+    "run_cfm_start.sh": "cf893c88f607f0a3d2b03fa9ddc48bf5c3f92c47fdb1f8ef1c1ad22a89151fad",
+    "start_cfm_job.py": "e97bede0beae73fab666d3501db6c09c811e4f2cf0832c4b31e77746a028b47c",
+    "test_cfm_data.py": "39725617c7891811f17e01705507429329fe2cd7ef1b33a5b8e2d926c2e565fe",
+    "test_cfm_model.py": "cd3adc1cb8bc0551906fe3a4fab2aac438a819a783a87000023326107802f0dc",
+    "test_cfm_start.py": "0d2b249a7008fe6c5394c243158cf1fcd7211a79908919be6d747ee080495626",
+    "train_cfm.py": "bc7cdc51cb2b3796bcd1d055ffdc3c09120f63c3f203a84ee68537e655961d2c",
+    "verify_cfm_start.py": "6e93a18dcf9ab262914a7f13411d00a997d7e56cadfe2bd00cac102168e02f20"
+  },
+  "synthetic_tests_passed": 19,
+  "new_real_data_training_runs": 0,
+  "new_real_data_neural_inference_runs": 0,
+  "new_physics_rollouts": 0,
+  "scope": "Freeze the accepted development filter and train a separate 7D-native-input CFM proposer offline; no CFM physical execution yet"
+}

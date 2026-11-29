@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinova-wheel-project"
+version = "0.1.0"
+description = "An external ManiSkill environment for Kinova wheel mounting"
+readme = "README.md"
+requires-python = ">=3.11"
+
+# Install a compatible ManiSkill checkout separately before installing this package.
+# This project does not vendor ManiSkill or select a particular user's checkout.
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["kinova_wheel*"]
+
+[tool.setuptools.package-data]
+kinova_wheel = [
+    "assets/custom/wheel_and_mount/dark_wood_floor.png",
+    "assets/custom/wheel_and_mount/wheel_disc.stl.coacd.ply",
+    "assets/custom/wheel_and_mount/wheel_gripper.stl",
+    "assets/custom/wheel_and_mount/wheel_mount_hub.stl",
+    "assets/custom/wheel_and_mount/wheel_mount_leg.stl",
+    "assets/robots/kinova_gen3_robotiq_2f85/*.urdf",
+    "assets/robots/kinova_gen3_robotiq_2f85/*.srdf",
+    "assets/robots/kinova_gen3_robotiq_2f85/meshes/arm/*",
+    "assets/robots/kinova_gen3_robotiq_2f85/meshes/gripper/collision/*",
+    "assets/robots/kinova_gen3_robotiq_2f85/meshes/gripper/visual/*",
+    "assets/custom/wheel_and_mount/wheel.stl",
+    "assets/custom/wheel_and_mount/wheel.stl.coacd.ply",
+]

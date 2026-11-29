@@ -1,0 +1,32 @@
+{
+  "version": "classical_first_advance_arbitration_v1",
+  "change_scope": "Only arbitration after the frozen controller returns phase advance",
+  "original_controller_calls_per_decision": 1,
+  "candidate": "The existing _classical_action(observation, current_estimated_state, advance)",
+  "final_check": "The existing _check with alignment_release=False; passed and geometry_passed must be True, status and geometry_status clear, and unknown_geometry_states zero",
+  "selection": "Prioritize the checked existing classical advance candidate; preserve an already selected classical advance action",
+  "rejected_or_unresolved": "Retain the original complete decision if the additional candidate is invalid, rejected, unknown or raises an exception",
+  "unchanged": [
+    "PPO and CFM weights",
+    "learned action target",
+    "TRAIN grasp mean",
+    "physics",
+    "controller gains and thresholds",
+    "110-control budget",
+    "approach and alignment",
+    "retreat",
+    "terminal hold",
+    "native success definition",
+    "evaluation-only force and object truth"
+  ],
+  "control_inputs": "Existing runtime observation, fixed calibration and current estimated state only",
+  "forbidden_control_inputs": [
+    "actual wheel pose",
+    "native success",
+    "is_grasped",
+    "contact force",
+    "future states"
+  ],
+  "learning_role": "The existing learned component remains available before advance and whenever the frozen phase machine returns to alignment",
+  "safety_guarantee": false
+}

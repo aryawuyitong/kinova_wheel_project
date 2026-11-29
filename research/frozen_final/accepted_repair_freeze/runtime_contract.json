@@ -1,0 +1,70 @@
+{
+  "proposer_input": "Native fixture-relative TCP pose7, unchanged for PPO and CFM",
+  "runtime_packet": [
+    "TCP world pose7",
+    "joint positions13",
+    "previous actual arm6",
+    "current proposal arm6"
+  ],
+  "wrapper_dimension": 90,
+  "neural_history_dimension": 84,
+  "output_dimension": 6,
+  "neural_history": "Three causal28D states: native TCP7, joint13, previous executed arm6, two validity masks",
+  "current_proposal_in_neural_input": false,
+  "learned_output": "Absolute arm6 target bounded to[-1,1]; residual=target-current_proposal without residual clipping",
+  "residual_possible_range": [
+    -2.0,
+    2.0
+  ],
+  "native_gripper": "Unchanged native coordinate7 radians[0,0.8], followed by existing closure override",
+  "estimator": "Frozen all-TRAIN mean grasp7, not a live wheel-pose sensor",
+  "fixture": "One fixed pre-control TCP/native-observation calibration per case; shared across all six methods",
+  "candidate_priority": "Original order outside advance; in nonterminal advance prefer the existing known-clear classical feedback candidate, otherwise retain the original selected decision",
+  "minimal_intervention_guarantee": false,
+  "forbidden_control_fields": [
+    "actual wheel pose",
+    "contact force",
+    "native success",
+    "grasp flags",
+    "future states"
+  ],
+  "evaluation": "Native insertion at110, sampled CAD overlap, net contact forces, stalling and retained grasp",
+  "safety_scope": "Finite nominal point-estimate checks, not a robust uncertainty or hardware damage guarantee",
+  "evaluation_role": "development_repair",
+  "held_out_test": false,
+  "method_version": "classical_first_advance_development_v1",
+  "repair_spec": {
+    "version": "classical_first_advance_arbitration_v1",
+    "change_scope": "Only arbitration after the frozen controller returns phase advance",
+    "original_controller_calls_per_decision": 1,
+    "candidate": "The existing _classical_action(observation, current_estimated_state, advance)",
+    "final_check": "The existing _check with alignment_release=False; passed and geometry_passed must be True, status and geometry_status clear, and unknown_geometry_states zero",
+    "selection": "Prioritize the checked existing classical advance candidate; preserve an already selected classical advance action",
+    "rejected_or_unresolved": "Retain the original complete decision if the additional candidate is invalid, rejected, unknown or raises an exception",
+    "unchanged": [
+      "PPO and CFM weights",
+      "learned action target",
+      "TRAIN grasp mean",
+      "physics",
+      "controller gains and thresholds",
+      "110-control budget",
+      "approach and alignment",
+      "retreat",
+      "terminal hold",
+      "native success definition",
+      "evaluation-only force and object truth"
+    ],
+    "control_inputs": "Existing runtime observation, fixed calibration and current estimated state only",
+    "forbidden_control_inputs": [
+      "actual wheel pose",
+      "native success",
+      "is_grasped",
+      "contact force",
+      "future states"
+    ],
+    "learning_role": "The existing learned component remains available before advance and whenever the frozen phase machine returns to alignment",
+    "safety_guarantee": false
+  },
+  "learning_role": "Actual learned execution is retained in approach/alignment; neural evaluations alone are not execution",
+  "full_uncertainty_coverage_established": false
+}

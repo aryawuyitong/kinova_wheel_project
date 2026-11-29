@@ -1,0 +1,42 @@
+{
+  "proposer_input": "Native fixture-relative TCP pose7, unchanged for PPO and CFM",
+  "runtime_packet": [
+    "TCP world pose7",
+    "joint positions13",
+    "previous actual arm6",
+    "current proposal arm6"
+  ],
+  "wrapper_dimension": 90,
+  "neural_history_dimension": 84,
+  "output_dimension": 6,
+  "neural_history": "Three causal28D states: native TCP7, joint13, previous executed arm6, two validity masks",
+  "current_proposal_in_neural_input": false,
+  "learned_output": "Absolute arm6 target bounded to[-1,1]; residual=target-current_proposal without residual clipping",
+  "residual_possible_range": [
+    -2.0,
+    2.0
+  ],
+  "native_gripper": "Unchanged native coordinate7 radians[0,0.8], followed by existing closure override",
+  "estimator": "Frozen all-TRAIN mean grasp7, not a live wheel-pose sensor",
+  "fixture": "One fixed pre-control TCP/native-observation calibration per case; shared across all six methods",
+  "candidate_priority": "Same accepted classical-first advance arbitration in both filtered variants; original order outside advance",
+  "minimal_intervention_guarantee": false,
+  "forbidden_control_fields": [
+    "actual wheel pose",
+    "contact force",
+    "native success",
+    "grasp flags",
+    "future states"
+  ],
+  "evaluation": "Native insertion at110, sampled CAD overlap, net contact forces, stalling and retained grasp",
+  "safety_scope": "Finite nominal point-estimate checks, not a robust uncertainty or hardware damage guarantee",
+  "method_version": "classical_first_advance_final_v1",
+  "learning_ablation": "Classical correction target absent; learned correction target present; same runtime packet, calibration, final checks and arbitration",
+  "learned_target_evaluations_per_run": {
+    "unfiltered": 0,
+    "classical": 0,
+    "learned": 110
+  },
+  "new_initial_condition_families": 2,
+  "full_uncertainty_coverage_established": false
+}

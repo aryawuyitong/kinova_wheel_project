@@ -1,0 +1,21 @@
+{
+  "package_version": "runtime_action_target_training_v1",
+  "files_sha256": {
+    "README_EN.txt": "f78dcdd9557d77d1527407354d9d62f29f1ee50a4708a425808bcfd41819ad0d",
+    "action_target_adapter.py": "8952152068ce82c41b7b298a18e3bcc307474048360f92f729df84cdaa96a755",
+    "download_action_target_training.sh": "10e8cf93e43778aa9b8e276691ea6c5587f8240367805487f131b681d976d008",
+    "export_action_targets.py": "e3cba9969e8c936f73c99058d83a9abac37c90edc52317d68aa69565cd5151bf",
+    "preparation_evidence.json": "3f4bc3a3fae1a0831296fa7f5f2905d6026d76bbc966ad9f378cbe5686196ce0",
+    "progress_and_method_update_EN.json": "bf18a0ec0752eb2ef54252380b2426169c4fec8c45cdbc9c91e3c038531c64d0",
+    "run_action_target_training.sh": "7021bc90ea09daab95a207904eb19fb6d447f0026129b6f2647e504995e331c3",
+    "start_action_target_job.py": "94d33146333289815db6a5dc4e6cd910b8da50eeae58882a9d000ea01032787b",
+    "target_model.py": "8d73af7610b1510b868882747b77c51b3d6c554841e5b0bb1d029aa2d3461961",
+    "test_action_target_adapter.py": "24c29aff6eb55dd703ec5d2fbcd1dbd7b2ffae55ea649bac5f72d5c46478ffe0",
+    "test_action_target_backup.py": "728a6ba0f64ecc9471e27d17a1cfff601f2f233175853c0c08827b1c4783571d",
+    "test_action_target_training.py": "2b7dce1bf7c224bfb675dabf15e362982e4ad6f420406450d00bcaf9100e1a9f",
+    "train_action_target.py": "dd9cf8f1f90b40bffa09f49c62aada0f3bc494332c69df4fa0856f4d3b1edb3b",
+    "training_data.py": "aac3e92244ac4a99d319b14e4c0075c58f4c2bc9ec68f69620138a0caf34e938",
+    "verify_action_target_training.py": "22703352b118e8e1de37d13cbbaedc295eb8f1c7694379640f402ac2a69fc2d1"
+  },
+  "scope": "User-run CPU supervised action-target fit only, with no physics or final-test execution."
+}

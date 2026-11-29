@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-27T19:26:31.560706+00:00",
+  "teacher": "frozen_F_seating_reserve_oracle",
+  "seed": 0,
+  "controls_per_rollout": 100,
+  "reference_run": "gripper-nominal-final-policy-20261103T042305.321633Z-58c0c1ae",
+  "reference_config_sha256": "5f007e189d767496457d2d3e008ed8f129c6f5d11f26f570148fc9d6d157b3ff",
+  "nominal_mount_pose": [
+    0.04999999701976776,
+    0.0,
+    0.1249999925494194,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "conditions": [
+    {
+      "id": "train_x_pos",
+      "split": "train",
+      "family": "train_x_pos",
+      "mount_pose": [
+        0.04999999701976776,
+        0.0,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "train_x_neg",
+      "split": "train",
+      "family": "train_x_neg",
+      "mount_pose": [
+        0.04999999701976776,
+        0.0,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "train_y_pos",
+      "split": "train",
+      "family": "train_y_pos",
+      "mount_pose": [
+        0.04999999701976776,
+        0.0,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "train_y_neg",
+      "split": "train",
+      "family": "train_y_neg",
+      "mount_pose": [
+        0.04999999701976776,
+        0.0,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "train_diagonal_pos",
+      "split": "train",
+      "family": "train_diagonal_pos",
+      "mount_pose": [
+        0.04999999701976776,
+        0.0,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "train_diagonal_neg",
+      "split": "train",
+      "family": "train_diagonal_neg",
+      "mount_pose": [
+        0.04999999701976776,
+        0.0,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        -1.5,
+        1.5,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "train_layout_pos",
+      "split": "train",
+      "family": "train_layout_pos",
+      "mount_pose": [
+        0.04999999701976776,
+        0.004,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        0.5,
+        -0.5,
+        -1.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "train_layout_neg",
+      "split": "train",
+      "family": "train_layout_neg",
+      "mount_pose": [
+        0.04999999701976776,
+        -0.004,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wheel_offset_seat_mm": [
+        -0.5,
+        0.5,
+        1.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        -0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "val_combined_pos",
+      "split": "validation",
+      "family": "val_combined_pos",
+      "mount_pose": [
+        0.04999999701976776,
+        0.002,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.008726646259971648
+      ],
+      "wheel_offset_seat_mm": [
+        0.75,
+        0.75,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.35,
+        0.35
+      ]
+    },
+    {
+      "id": "val_combined_neg",
+      "split": "validation",
+      "family": "val_combined_neg",
+      "mount_pose": [
+        0.04999999701976776,
+        -0.002,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        -0.008726646259971648
+      ],
+      "wheel_offset_seat_mm": [
+        -0.75,
+        -0.75,
+        0.0
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        -0.35,
+        -0.35
+      ]
+    },
+    {
+      "id": "reserved_combined_1",
+      "split": "test_reserved",
+      "family": "reserved_combined_1",
+      "mount_pose": [
+        0.04999999701976776,
+        0.003,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        -0.006981317007977318
+      ],
+      "wheel_offset_seat_mm": [
+        1.25,
+        0.5,
+        -0.5
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.25,
+        0.0,
+        0.6
+      ]
+    },
+    {
+      "id": "reserved_combined_2",
+      "split": "test_reserved",
+      "family": "reserved_combined_2",
+      "mount_pose": [
+        0.04999999701976776,
+        -0.003,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.006981317007977318
+      ],
+      "wheel_offset_seat_mm": [
+        -1.25,
+        -0.5,
+        0.5
+      ],
+      "wheel_rotvec_seat_deg": [
+        -0.25,
+        0.0,
+        -0.6
+      ]
+    },
+    {
+      "id": "reserved_combined_3",
+      "split": "test_reserved",
+      "family": "reserved_combined_3",
+      "mount_pose": [
+        0.04999999701976776,
+        -0.001,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        -0.006981317007977318
+      ],
+      "wheel_offset_seat_mm": [
+        0.5,
+        -1.25,
+        0.5
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        0.25,
+        -0.6
+      ]
+    },
+    {
+      "id": "reserved_combined_4",
+      "split": "test_reserved",
+      "family": "reserved_combined_4",
+      "mount_pose": [
+        0.04999999701976776,
+        0.001,
+        0.1249999925494194,
+        0.0,
+        0.0,
+        0.006981317007977318
+      ],
+      "wheel_offset_seat_mm": [
+        -0.5,
+        1.25,
+        -0.5
+      ],
+      "wheel_rotvec_seat_deg": [
+        0.0,
+        -0.25,
+        0.6
+      ]
+    }
+  ],
+  "split_unit": "Complete initial-condition family, including any repeats and augmentations.",
+  "historical_nominal_and_tuned_cases": "Development/regression only; not newly untouched test cases.",
+  "coverage": "Bounded same-asset simulation starts: genuine wheel-relative offsets/rotations, plus a few fixture/IK layout changes.",
+  "interpretation": "Small course-project dataset; no unseen-object or hardware generalization claim.",
+  "reserved_test_policy": "Do not execute reserved conditions until model, features and hyperparameters are frozen.",
+  "teacher_eligibility": "Final native success, 1001 valid geometry states, zero unknowns, zero overlap above 0.001 mm^3. Preserve all failures.",
+  "normalization_policy": "Fit on eligible training families only; validation is never used in optimizer updates.",
+  "counterfactual_policy": "Teacher outcome does not label recomputed or rejected PPO proposals safe/unsafe."
+}
