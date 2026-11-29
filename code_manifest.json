@@ -21,7 +21,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "2686242a9f115e5881bed2ba9a3de5c60a5f24b415e5d4ee0ee563ff2638b857"
+      "sha256": "a6c47fcad747f9da6258986147373b1d04b154d2a4c15f219ae9f202e3ca9443"
+    },
+    {
+      "path": "docs/assets/insertion-oblique.gif",
+      "sha256": "1b1153c9e422ccea5e713f2aeb777fdbdb2e5258103019b080778b1ed9596f32"
     },
     {
       "path": "docs/assets/insertion-oblique.png",

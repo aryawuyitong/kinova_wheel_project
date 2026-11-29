@@ -32,10 +32,10 @@ The study compares **unfiltered**, **classical-filtered** and **learned-filtered
 | Frozen PPO or CFM proposer | Classical correction, optional learned action target, shared checks and fallback | Insertion, sampled CAD overlap, pair-net contact force and stalling |
 
 <p align="center">
-  <img src="docs/assets/insertion-oblique.png" alt="Actual RViz saved-state replay: CFM with the classical filter at the final control, showing the gripper-held wheel inserted onto the fixture" width="100%" />
+  <img src="docs/assets/insertion-oblique.gif" alt="Complete wheel insertion replay: frozen CFM with the classical post-training filter, controls 0 through 110, oblique view at 0.25x simulation speed" width="100%" />
 </p>
 
-*Actual saved-state replay from the frozen final evaluation: CFM + classical filter, `frozen_fresh_1`, control 110, oblique view. RViz visualizes the recorded simulation; numerical outcomes are evaluated from the saved physics and geometry records.*
+*Complete insertion replay from the frozen final evaluation: **CFM + classical filter**, `frozen_fresh_1`, oblique view. The looping GIF retains all **111 recorded control states (0–110)**: **22.2 seconds at 0.25× simulation speed**, representing 5.5 seconds of simulation. This rollout inserts with retained grasp, zero recorded wheel/hub and wheel/leg net contact force, and no above-tolerance sampled CAD intersection. RViz visualizes the recorded simulation; numerical outcomes come from the saved physics and geometry records.*
 
 ## Method
 
