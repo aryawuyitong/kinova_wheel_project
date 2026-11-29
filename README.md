@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/assets/hero.svg" alt="Kinova Wheel Insertion — Post-training runtime safety filtering" width="100%" />
-</p>
+<h1 align="center">Kinova Wheel Insertion</h1>
 
 <p align="center">
   <a href="#method"><img src="https://img.shields.io/badge/CONTROL-Post--training%20filter-0F766E?style=flat-square" alt="Post-training filter" /></a>
