@@ -100,7 +100,7 @@ Model source: [action target](research/frozen_final/frozen_runner/target_model.p
 
 ### Learned-component ablation
 
-The final **classical versus learned** comparison switches the learned target **OFF versus ON**, while holding calibration, observations, checks, ADVANCE arbitration and the control budget fixed. It separates the contribution of learned candidates from the shared filter logic.
+The final **classical versus learned** comparison switches the learned target **OFF versus ON**, while holding calibration, the observation input interface, checks, ADVANCE arbitration and the control budget fixed. Actual closed-loop observations may differ after the controllers execute different actions. This comparison isolates the contribution of learned candidates under the shared filter logic.
 
 | Supervised component | TRAIN-mean baseline | Ridge baseline | Neural model | Metric |
 | :--- | ---: | ---: | ---: | :--- |
