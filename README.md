@@ -238,7 +238,7 @@ These works inform the policy and safety-filter framing. The implemented finite 
 
 ## Author and license
 
-**Yitong Wu** · Carnegie Mellon University · 11-785 final project  
-Mentorship: **Nayesha Gandotra** and **Devansh**.
+**Yitong Wu** · Carnegie Mellon University · 11-785 Introduce to Deep Learning project  
+Mentorship: **Nayesha Gandotra** , **Devansh Royal Jonnalagadda**.
 
 Project code is available under [Apache License 2.0](LICENSE). Robot meshes and other included assets retain the notices in [LICENSE-3RD-PARTY](LICENSE-3RD-PARTY).
